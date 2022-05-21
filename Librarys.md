@@ -27,7 +27,19 @@ Here is how its used
 --init
 activity-[1][Minecraft]
 ```
+## Chat
+The chat library is rather simple, it lets you reply (via a chat) to the user.
 
+There are 2 arguments, the first argument is what it will reply to, the second will be what it replies with
+
+so in this example it will respond to "hello" with "world"
+```
+--import
+>>chat
+--init
+--main
+chat-[Hello][World!]
+```
 # How to make a library
 
 Let me put something out of the way first, this is a bad explanation as I'm bad at explaining so go to the example and read the pre-existing libraries I made
