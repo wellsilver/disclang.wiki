@@ -17,6 +17,7 @@ To compile you get the compiler from the [releases](https://github.com/wellsilve
 # Syntax
 
 Here is some syntax
+```
 
 --<mode> sets mode; import, init, main
 
@@ -29,7 +30,7 @@ Here is some syntax
 >><name> export a module
 
 # Example
-
+```
 ```
 --import
 >>chat
