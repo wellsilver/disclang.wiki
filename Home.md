@@ -30,7 +30,17 @@ Here is some syntax
 
 ## Example
 
-```www
-www
-ww
+```
+--import
+>>chat
+>>reply
+>>activity
+>>out
+--init
+activity-[1][Minecraft]
+out-[Started!]
+--main
+chat-[Hello][World!]
+chat-[I like cats!][yo me too]
+chat-[uwu][shut]
 ```
