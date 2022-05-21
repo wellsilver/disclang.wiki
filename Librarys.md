@@ -1,6 +1,6 @@
 # How to use librarys
 
-To use a library you export it
+To use a library you export it after downloading to the "lib" folder
 
 `>>library_here`
 
@@ -12,6 +12,8 @@ library_here-[Hello][World!]
 ```
 
 # Libraries
+
+To use a from here library, get the python file for the library from [here](https://github.com/wellsilver/disclang/tree/main/libaries) and place it in the "lib" folder
 
 ## Activity
 
