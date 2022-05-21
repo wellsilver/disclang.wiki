@@ -11,6 +11,23 @@ and then you can use it by calling its name in init or main
 library_here-[Hello][World!]
 ```
 
+# Libraries
+
+## Activity
+
+The activity library is used during init mode and can change your activity
+
+Currently the only activity working is "playing" (1)
+
+Here is how its used
+
+```
+--import
+>>activity
+--init
+activity-[1][Minecraft]
+```
+
 # How to make a library
 
 Let me put something out of the way first, this is a bad explanation as I'm bad at explaining so go to the example and read the pre-existing libraries I made
