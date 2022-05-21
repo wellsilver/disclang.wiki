@@ -4,5 +4,12 @@ Welcome to the disclang wiki!
 
 You first of all download the compiler from the releases page, then make a new folder somewhere.
 
-The folder should look like this
-![image](https://user-images.githubusercontent.com/67511181/169667959-da3fa5a2-1408-4918-8fb4-8aa83a1058b5.png)
+The folder should look like this (replit)
+
+![image](https://user-images.githubusercontent.com/67511181/169667989-e10ef666-e64d-4c13-843b-7c0c9af0e954.png)
+
+You can see that it has a src, library, and the compiler. The library has some of the things I made that you can see [here](https://github.com/wellsilver/disclang/tree/main/libaries)
+
+the src folder contains the source, or main.dss
+
+To compile you get the compiler from the [releases](https://github.com/wellsilver/disclang/releases)
