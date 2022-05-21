@@ -1,4 +1,4 @@
-## How to use librarys
+# How to use librarys
 
 To use a library you export it
 
@@ -6,11 +6,12 @@ To use a library you export it
 
 and then you can use it by calling its name in init or main
 
-`--main`
+```--main
+library_here-[Hello][World!]```
 
-`library_here-[Hello][World!]`
+# How to make a library
 
-## How to make a library
+Let me put something out of the way first, this is a bad explanation as I'm bad at explaining so go to the example and read the pre-existing libraries I made
 
 To make a library its pretty simple, you make a python file like this...
 
@@ -35,3 +36,27 @@ And you can use libi like this
 ```
 libi.getargs(i,2) ```
 This gets 2 arguments from "reply-[arr][arr]" and it returns a list like this ["arr","arr"]
+
+## example
+
+Wich means we can use libi like this (out.py)
+
+```
+import lib.libi
+def main(i):
+  a=lib.libi.getargs(i,1)
+  return f"  print('{a[0]}')"
+```
+So let me explain this, it first imports libi, then makes a function called "main" (required) that uses libi to get 1 argument from the command then it returns a print function.
+
+This is how the example is used in our script
+
+```
+--import
+>>out
+--init
+out-[Started!]
+--main
+out-[Something is there!]
+```
+
