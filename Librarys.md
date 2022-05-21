@@ -22,4 +22,16 @@ The 'i' variable is the entire command
 
 So if the file was named reply.py "i" would look like this "reply-[hh][hh]"
 
-Scared? Dont worry, in the (libraries folder)[w]
+## libi
+
+Scared? Dont worry, in the [libraries folder](https://github.com/wellsilver/disclang/tree/main/libaries) there is a libi.py that people are recommended to use, you can import this libi .py like this
+
+```
+import lib.libi
+```
+
+And you can use libi like this
+
+```
+libi.getargs(i,2) ```
+This gets 2 arguments from "reply-[arr][arr]" and it returns a list like this ["arr","arr"]
