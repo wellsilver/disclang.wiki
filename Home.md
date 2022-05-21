@@ -2,7 +2,7 @@ Welcome to the disclang wiki!
 
 # Setup
 
-You first of all download the compiler from the releases page, then make a new folder somewhere.
+You first need to make an empty folder
 
 The folder should look like this (replit)
 
@@ -28,7 +28,7 @@ Here is some syntax
 
 >><name> export a module
 
-## Example
+# Example
 
 ```
 --import
