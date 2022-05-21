@@ -12,4 +12,35 @@ You can see that it has a src, library, and the compiler. The library has some o
 
 the src folder contains the source, or main.dss
 
-To compile you get the compiler from the [releases](https://github.com/wellsilver/disclang/releases)
+To compile you get the compiler from the [releases](https://github.com/wellsilver/disclang/releases) and run it in the same folder with src and lib, the output file is out.py
+
+# Syntax
+
+Here is some syntax
+
+--<mode> sets mode; import, init, main
+
+:: note
+
+:k[<num>] multi line note
+
+<command>-[<arg>] command
+
+>><name> export a module
+
+## Example
+
+`--import
+>>chat
+>>reply
+>>activity
+>>out
+--init
+activity-[1][Minecraft]
+out-[Started!]
+--main
+chat-[Hello][World!]
+chat-[I like cats!][yo me too]
+chat-[uwu][shut]`
+
+
