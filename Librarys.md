@@ -6,8 +6,10 @@ To use a library you export it
 
 and then you can use it by calling its name in init or main
 
-```--main
-library_here-[Hello][World!]```
+```
+--main
+library_here-[Hello][World!]
+```
 
 # How to make a library
 
@@ -34,7 +36,8 @@ import lib.libi
 And you can use libi like this
 
 ```
-libi.getargs(i,2) ```
+libi.getargs(i,2) 
+```
 This gets 2 arguments from "reply-[arr][arr]" and it returns a list like this ["arr","arr"]
 
 ## example
