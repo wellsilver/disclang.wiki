@@ -18,15 +18,10 @@ To compile you get the compiler from the [releases](https://github.com/wellsilve
 
 Here is some syntax
 ```
-
 --<mode> sets mode; import, init, main
-
 :: note
-
 :k[<num>] multi line note
-
 <command>-[<arg>] command
-
 >><name> export a module
 ```
 # Example
