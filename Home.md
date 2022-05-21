@@ -28,9 +28,9 @@ Here is some syntax
 <command>-[<arg>] command
 
 >><name> export a module
-
-# Example
 ```
+# Example
+
 ```
 --import
 >>chat
